@@ -9,11 +9,11 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: "autoUpdate",
-      includeAssets: ["favicon.ico", "icons.svg", "pwa-icon.png"],
+      includeAssets: ["favicon.ico", "icons.svg"],
       manifest: {
         name: "Mi aplicacion de tareas",
         short_name: "todo app",
-        description: "Mi primera lista de tareas como pwa",
+        description: "Pwa",
         theme_color: "#C0C0C0",
         background_color: "#C0C0C0",
         display: "standalone",
